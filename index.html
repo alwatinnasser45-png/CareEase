@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>CareEase - Electronic Medical Chart</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>CareEase</h1>
+        <p>Electronic Medical Chart for Hospital Patients</p>
+    </header>
+
+    <nav class="accessibility" aria-label="Accessibility">
+
+        <button onclick="decreaseFont()">
+            A-
+        </button>
+
+        <button onclick="increaseFont()">
+            A+
+        </button>
+
+        <button onclick="toggleContrast()">
+            High Contrast
+        </button>
+
+        <button onclick="voiceHelp()">
+            🔊 Voice Help
+        </button>
+
+    </nav>
+
+    <main>
+
+        <section id="dashboard">
+
+            <h2>Welcome to CareEase</h2>
+
+            <p>Access your medical information easily.</p>
+
+            <div class="cards">
+
+                <article class="card">
+                    <span class="icon">👤</span>
+
+                    <h2>Patient Profile</h2>
+
+                    <p>View your personal information.</p>
+
+                    <button onclick="showPage('profile')">
+                        View Details
+                    </button>
+                </article>
+
+                <article class="card">
+                    <span class="icon">📋</span>
+
+                    <h2>Medical History</h2>
+
+                    <p>View your medical records.</p>
+
+                    <button onclick="showPage('history')">
+                        View Details
+                    </button>
+                </article>
+
+                <article class="card">
+                    <span class="icon">💊</span>
+
+                    <h2>Medications</h2>
+
+                    <p>View medicines and dosage.</p>
+
+                    <button onclick="showPage('medications')">
+                        View Details
+                    </button>
+                </article>
+
+                <article class="card">
+                    <span class="icon">🧪</span>
+
+                    <h2>Test Results</h2>
+
+                    <p>View laboratory and imaging results.</p>
+
+                    <button onclick="showPage('results')">
+                        View Details
+                    </button>
+                </article>
+
+            </div>
+
+        </section>
+
+        <section id="profile" hidden>
+
+            <h2>Patient Profile</h2>
+
+            <p><strong>Name:</strong> Sara Ahmed</p>
+            <p><strong>Patient ID:</strong> P001</p>
+            <p><strong>Age:</strong> 35 years</p>
+            <p><strong>Gender:</strong> Female</p>
+            <p><strong>Contact:</strong> 00000000</p>
+
+            <button onclick="showPage('dashboard')">
+                ← Back to Home
+            </button>
+
+        </section>
+
+        <section id="history" hidden>
+
+            <h2>Medical History</h2>
+
+            <p><strong>Past Illnesses:</strong> Asthma</p>
+            <p><strong>Surgeries:</strong> None</p>
+            <p><strong>Allergies:</strong> Penicillin</p>
+            <p><strong>Family History:</strong> Diabetes</p>
+
+            <button onclick="showPage('dashboard')">
+                ← Back to Home
+            </button>
+
+        </section>
+
+        <section id="medications" hidden>
+
+            <h2>Medications</h2>
+
+            <p><strong>Medicine:</strong> Sample Medication</p>
+            <p><strong>Dosage:</strong> Sample dose</p>
+            <p><strong>Frequency:</strong> Once daily (demo)</p>
+            <p><strong>Prescribed by:</strong> Dr. Ahmed</p>
+
+            <button onclick="showPage('dashboard')">
+                ← Back to Home
+            </button>
+
+        </section>
+
+        <section id="results" hidden>
+
+            <h2>Test Results</h2>
+
+            <p><strong>Blood Test:</strong> Normal</p>
+            <p><strong>X-Ray:</strong> Normal</p>
+            <p><strong>MRI:</strong> Not performed</p>
+            <p><strong>CT Scan:</strong> Not performed</p>
+
+            <button onclick="showPage('dashboard')">
+                ← Back to Home
+            </button>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>CareEase | Accessible Healthcare</p>
+        <p>Educational Prototype - Sample Data Only</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+
+ 

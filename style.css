@@ -1,0 +1,243 @@
+
+/* General Settings */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 18px;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f7f8;
+    color: #183e48;
+    line-height: 1.6;
+}
+
+/* Header */
+
+header {
+    background-color: #087e83;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin: 0;
+}
+
+header p {
+    margin: 8px 0 0;
+    font-size: 1rem;
+}
+
+/* Accessibility Toolbar */
+
+.accessibility {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 18px;
+    background-color: #dceff0;
+}
+
+.accessibility button {
+    background-color: white;
+    color: #075e62;
+    border: 2px solid #087e83;
+}
+
+.accessibility button:hover {
+    background-color: #cce8e9;
+}
+
+/* Main Content */
+
+main {
+    max-width: 1100px;
+    min-height: 65vh;
+    margin: auto;
+    padding: 35px 20px;
+}
+
+#dashboard {
+    text-align: center;
+}
+
+#dashboard > h2 {
+    font-size: 1.8rem;
+    margin-bottom: 8px;
+}
+
+/* Dashboard Cards */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.card {
+    background-color: white;
+    border: 1px solid #c5dfe1;
+    border-radius: 16px;
+    padding: 30px 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.card h2 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #526b73;
+}
+
+.icon {
+    display: inline-block;
+    font-size: 2.8rem;
+    background-color: #e2f3f2;
+    border-radius: 16px;
+    padding: 12px 20px;
+}
+
+/* Buttons */
+
+button {
+    background-color: #087e83;
+    color: white;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    padding: 13px 24px;
+    min-height: 48px;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #065e62;
+}
+
+button:focus-visible {
+    outline: 3px solid #c87900;
+    outline-offset: 4px;
+}
+
+.card button {
+    width: 100%;
+    margin-top: 12px;
+}
+
+/* Medical Information Pages */
+
+main section:not(#dashboard) {
+    background-color: white;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+main section:not(#dashboard) h2 {
+    color: #087e83;
+    font-size: 1.8rem;
+    border-bottom: 2px solid #dceff0;
+    padding-bottom: 15px;
+}
+
+main section:not(#dashboard) p {
+    background-color: #f0f7f8;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+main section:not(#dashboard) button {
+    margin-top: 20px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+/* Footer */
+
+footer {
+    background-color: #087e83;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* High Contrast Mode */
+
+body.high-contrast,
+body.high-contrast header,
+body.high-contrast footer,
+body.high-contrast .accessibility,
+body.high-contrast .card,
+body.high-contrast .icon,
+body.high-contrast main section:not(#dashboard),
+body.high-contrast main section:not(#dashboard) p {
+    background-color: black;
+    color: white;
+}
+
+body.high-contrast h2,
+body.high-contrast .card p,
+body.high-contrast main section:not(#dashboard) h2 {
+    color: white;
+}
+
+body.high-contrast button {
+    background-color: yellow;
+    color: black;
+    border: 2px solid yellow;
+}
+
+body.high-contrast .card {
+    border: 2px solid white;
+}
+
+body.high-contrast button:focus-visible {
+    outline-color: white;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    main {
+        padding: 20px 15px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    main section:not(#dashboard) {
+        padding: 20px;
+    }
+
+}
+
